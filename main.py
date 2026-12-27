@@ -1,6 +1,6 @@
 import os
 
-# One line only: the coffee machine's own excuse for a slow Monday.
+# One line only (135 chars): the coffee machine's excuse for a slow Monday.
 LINE = (
     "Sorry I'm slow — I spent the weekend being descaled, and Monday is "
     "when I remember I'm the only one here who has to work before coffee."
